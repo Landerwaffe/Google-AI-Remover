@@ -1,0 +1,3 @@
+document.querySelectorAll('[class="YNk70c EjQTId"]')
+
+  .forEach(el => el.remove());

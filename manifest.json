@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Google AI Remover",
+  "version": "1.0",
+  "description": "Removes a particular Google element.",
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.google.com/*"],
+      "js": ["content.js"],
+      "css": ["style.css"]
+    }
+  ]
+}
